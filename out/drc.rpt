@@ -1,0 +1,200 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Thu Dec 10 12:49:50 2026
+| Host         : CC-Desktop running 64-bit major release  (build 9200)
+| Command      : report_drc -file out/drc.rpt
+| Design       : a7lite_ident
+| Device       : xc7a35tfgg484-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: a7lite_ident
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 18
++-------------+----------+-------------------------------------------------------------+--------+
+| Rule        | Severity | Description                                                 | Checks |
++-------------+----------+-------------------------------------------------------------+--------+
+| LUTLP-2     | Warning  | Combinatorial Loop Allowed                                  | 6      |
+| PDRC-153    | Warning  | Gated clock check                                           | 6      |
+| PLHOLDVIO-2 | Warning  | Non-Optimal connections which could lead to hold violations | 6      |
++-------------+----------+-------------------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+LUTLP-2#1 Warning
+Combinatorial Loop Allowed  
+13 LUT cells form a combinatorial loop. This can create a race condition. Timing analysis may not be accurate. The preferred resolution is to modify the design to remove combinatorial logic loops. This loop has been identified in the constraints as being known and understood by use of the ALLOW_COMBINATORIAL_LOOPS property on a net in the loop. The cells in the loop are: g_ro[0].u_ro/u_osc/g_inv[10].u_lut, g_ro[0].u_ro/u_osc/g_inv[11].u_lut,
+g_ro[0].u_ro/u_osc/g_inv[12].u_lut, g_ro[0].u_ro/u_osc/g_inv[1].u_lut,
+g_ro[0].u_ro/u_osc/g_inv[2].u_lut, g_ro[0].u_ro/u_osc/g_inv[3].u_lut,
+g_ro[0].u_ro/u_osc/g_inv[4].u_lut, g_ro[0].u_ro/u_osc/g_inv[5].u_lut,
+g_ro[0].u_ro/u_osc/g_inv[6].u_lut, g_ro[0].u_ro/u_osc/g_inv[7].u_lut,
+g_ro[0].u_ro/u_osc/g_inv[8].u_lut, g_ro[0].u_ro/u_osc/g_inv[9].u_lut
+g_ro[0].u_ro/u_osc/u_nand.
+Related violations: <none>
+
+LUTLP-2#2 Warning
+Combinatorial Loop Allowed  
+13 LUT cells form a combinatorial loop. This can create a race condition. Timing analysis may not be accurate. The preferred resolution is to modify the design to remove combinatorial logic loops. This loop has been identified in the constraints as being known and understood by use of the ALLOW_COMBINATORIAL_LOOPS property on a net in the loop. The cells in the loop are: g_ro[1].u_ro/u_osc/g_inv[10].u_lut, g_ro[1].u_ro/u_osc/g_inv[11].u_lut,
+g_ro[1].u_ro/u_osc/g_inv[12].u_lut, g_ro[1].u_ro/u_osc/g_inv[1].u_lut,
+g_ro[1].u_ro/u_osc/g_inv[2].u_lut, g_ro[1].u_ro/u_osc/g_inv[3].u_lut,
+g_ro[1].u_ro/u_osc/g_inv[4].u_lut, g_ro[1].u_ro/u_osc/g_inv[5].u_lut,
+g_ro[1].u_ro/u_osc/g_inv[6].u_lut, g_ro[1].u_ro/u_osc/g_inv[7].u_lut,
+g_ro[1].u_ro/u_osc/g_inv[8].u_lut, g_ro[1].u_ro/u_osc/g_inv[9].u_lut
+g_ro[1].u_ro/u_osc/u_nand.
+Related violations: <none>
+
+LUTLP-2#3 Warning
+Combinatorial Loop Allowed  
+13 LUT cells form a combinatorial loop. This can create a race condition. Timing analysis may not be accurate. The preferred resolution is to modify the design to remove combinatorial logic loops. This loop has been identified in the constraints as being known and understood by use of the ALLOW_COMBINATORIAL_LOOPS property on a net in the loop. The cells in the loop are: g_ro[2].u_ro/u_osc/g_inv[10].u_lut, g_ro[2].u_ro/u_osc/g_inv[11].u_lut,
+g_ro[2].u_ro/u_osc/g_inv[12].u_lut, g_ro[2].u_ro/u_osc/g_inv[1].u_lut,
+g_ro[2].u_ro/u_osc/g_inv[2].u_lut, g_ro[2].u_ro/u_osc/g_inv[3].u_lut,
+g_ro[2].u_ro/u_osc/g_inv[4].u_lut, g_ro[2].u_ro/u_osc/g_inv[5].u_lut,
+g_ro[2].u_ro/u_osc/g_inv[6].u_lut, g_ro[2].u_ro/u_osc/g_inv[7].u_lut,
+g_ro[2].u_ro/u_osc/g_inv[8].u_lut, g_ro[2].u_ro/u_osc/g_inv[9].u_lut
+g_ro[2].u_ro/u_osc/u_nand.
+Related violations: <none>
+
+LUTLP-2#4 Warning
+Combinatorial Loop Allowed  
+13 LUT cells form a combinatorial loop. This can create a race condition. Timing analysis may not be accurate. The preferred resolution is to modify the design to remove combinatorial logic loops. This loop has been identified in the constraints as being known and understood by use of the ALLOW_COMBINATORIAL_LOOPS property on a net in the loop. The cells in the loop are: g_ro[3].u_ro/u_osc/g_inv[10].u_lut, g_ro[3].u_ro/u_osc/g_inv[11].u_lut,
+g_ro[3].u_ro/u_osc/g_inv[12].u_lut, g_ro[3].u_ro/u_osc/g_inv[1].u_lut,
+g_ro[3].u_ro/u_osc/g_inv[2].u_lut, g_ro[3].u_ro/u_osc/g_inv[3].u_lut,
+g_ro[3].u_ro/u_osc/g_inv[4].u_lut, g_ro[3].u_ro/u_osc/g_inv[5].u_lut,
+g_ro[3].u_ro/u_osc/g_inv[6].u_lut, g_ro[3].u_ro/u_osc/g_inv[7].u_lut,
+g_ro[3].u_ro/u_osc/g_inv[8].u_lut, g_ro[3].u_ro/u_osc/g_inv[9].u_lut
+g_ro[3].u_ro/u_osc/u_nand.
+Related violations: <none>
+
+LUTLP-2#5 Warning
+Combinatorial Loop Allowed  
+13 LUT cells form a combinatorial loop. This can create a race condition. Timing analysis may not be accurate. The preferred resolution is to modify the design to remove combinatorial logic loops. This loop has been identified in the constraints as being known and understood by use of the ALLOW_COMBINATORIAL_LOOPS property on a net in the loop. The cells in the loop are: g_ro[4].u_ro/u_osc/g_inv[10].u_lut, g_ro[4].u_ro/u_osc/g_inv[11].u_lut,
+g_ro[4].u_ro/u_osc/g_inv[12].u_lut, g_ro[4].u_ro/u_osc/g_inv[1].u_lut,
+g_ro[4].u_ro/u_osc/g_inv[2].u_lut, g_ro[4].u_ro/u_osc/g_inv[3].u_lut,
+g_ro[4].u_ro/u_osc/g_inv[4].u_lut, g_ro[4].u_ro/u_osc/g_inv[5].u_lut,
+g_ro[4].u_ro/u_osc/g_inv[6].u_lut, g_ro[4].u_ro/u_osc/g_inv[7].u_lut,
+g_ro[4].u_ro/u_osc/g_inv[8].u_lut, g_ro[4].u_ro/u_osc/g_inv[9].u_lut
+g_ro[4].u_ro/u_osc/u_nand.
+Related violations: <none>
+
+LUTLP-2#6 Warning
+Combinatorial Loop Allowed  
+13 LUT cells form a combinatorial loop. This can create a race condition. Timing analysis may not be accurate. The preferred resolution is to modify the design to remove combinatorial logic loops. This loop has been identified in the constraints as being known and understood by use of the ALLOW_COMBINATORIAL_LOOPS property on a net in the loop. The cells in the loop are: g_ro[5].u_ro/u_osc/g_inv[10].u_lut, g_ro[5].u_ro/u_osc/g_inv[11].u_lut,
+g_ro[5].u_ro/u_osc/g_inv[12].u_lut, g_ro[5].u_ro/u_osc/g_inv[1].u_lut,
+g_ro[5].u_ro/u_osc/g_inv[2].u_lut, g_ro[5].u_ro/u_osc/g_inv[3].u_lut,
+g_ro[5].u_ro/u_osc/g_inv[4].u_lut, g_ro[5].u_ro/u_osc/g_inv[5].u_lut,
+g_ro[5].u_ro/u_osc/g_inv[6].u_lut, g_ro[5].u_ro/u_osc/g_inv[7].u_lut,
+g_ro[5].u_ro/u_osc/g_inv[8].u_lut, g_ro[5].u_ro/u_osc/g_inv[9].u_lut
+g_ro[5].u_ro/u_osc/u_nand.
+Related violations: <none>
+
+PDRC-153#1 Warning
+Gated clock check  
+Net g_ro[0].u_ro/u_osc/chain[12] is a gated clock net sourced by a combinational pin g_ro[0].u_ro/u_osc/g_inv[12].u_lut/O, cell g_ro[0].u_ro/u_osc/g_inv[12].u_lut. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#2 Warning
+Gated clock check  
+Net g_ro[1].u_ro/u_osc/chain[12] is a gated clock net sourced by a combinational pin g_ro[1].u_ro/u_osc/g_inv[12].u_lut/O, cell g_ro[1].u_ro/u_osc/g_inv[12].u_lut. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#3 Warning
+Gated clock check  
+Net g_ro[2].u_ro/u_osc/chain[12] is a gated clock net sourced by a combinational pin g_ro[2].u_ro/u_osc/g_inv[12].u_lut/O, cell g_ro[2].u_ro/u_osc/g_inv[12].u_lut. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#4 Warning
+Gated clock check  
+Net g_ro[3].u_ro/u_osc/chain[12] is a gated clock net sourced by a combinational pin g_ro[3].u_ro/u_osc/g_inv[12].u_lut/O, cell g_ro[3].u_ro/u_osc/g_inv[12].u_lut. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#5 Warning
+Gated clock check  
+Net g_ro[4].u_ro/u_osc/chain[12] is a gated clock net sourced by a combinational pin g_ro[4].u_ro/u_osc/g_inv[12].u_lut/O, cell g_ro[4].u_ro/u_osc/g_inv[12].u_lut. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#6 Warning
+Gated clock check  
+Net g_ro[5].u_ro/u_osc/chain[12] is a gated clock net sourced by a combinational pin g_ro[5].u_ro/u_osc/g_inv[12].u_lut/O, cell g_ro[5].u_ro/u_osc/g_inv[12].u_lut. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PLHOLDVIO-2#1 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT g_ro[0].u_ro/u_osc/g_inv[12].u_lut is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
+g_ro[0].u_ro/c_reg[0], g_ro[0].u_ro/c_reg[10], g_ro[0].u_ro/c_reg[11],
+g_ro[0].u_ro/c_reg[12], g_ro[0].u_ro/c_reg[13], g_ro[0].u_ro/c_reg[14],
+g_ro[0].u_ro/c_reg[15], g_ro[0].u_ro/c_reg[16], g_ro[0].u_ro/c_reg[17],
+g_ro[0].u_ro/c_reg[18], g_ro[0].u_ro/c_reg[19], g_ro[0].u_ro/c_reg[1],
+g_ro[0].u_ro/c_reg[20], g_ro[0].u_ro/c_reg[21], g_ro[0].u_ro/c_reg[22]
+ (the first 15 of 24 listed)
+Related violations: <none>
+
+PLHOLDVIO-2#2 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT g_ro[1].u_ro/u_osc/g_inv[12].u_lut is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
+g_ro[1].u_ro/c_reg[0], g_ro[1].u_ro/c_reg[10], g_ro[1].u_ro/c_reg[11],
+g_ro[1].u_ro/c_reg[12], g_ro[1].u_ro/c_reg[13], g_ro[1].u_ro/c_reg[14],
+g_ro[1].u_ro/c_reg[15], g_ro[1].u_ro/c_reg[16], g_ro[1].u_ro/c_reg[17],
+g_ro[1].u_ro/c_reg[18], g_ro[1].u_ro/c_reg[19], g_ro[1].u_ro/c_reg[1],
+g_ro[1].u_ro/c_reg[20], g_ro[1].u_ro/c_reg[21], g_ro[1].u_ro/c_reg[22]
+ (the first 15 of 24 listed)
+Related violations: <none>
+
+PLHOLDVIO-2#3 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT g_ro[2].u_ro/u_osc/g_inv[12].u_lut is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
+g_ro[2].u_ro/c_reg[0], g_ro[2].u_ro/c_reg[10], g_ro[2].u_ro/c_reg[11],
+g_ro[2].u_ro/c_reg[12], g_ro[2].u_ro/c_reg[13], g_ro[2].u_ro/c_reg[14],
+g_ro[2].u_ro/c_reg[15], g_ro[2].u_ro/c_reg[16], g_ro[2].u_ro/c_reg[17],
+g_ro[2].u_ro/c_reg[18], g_ro[2].u_ro/c_reg[19], g_ro[2].u_ro/c_reg[1],
+g_ro[2].u_ro/c_reg[20], g_ro[2].u_ro/c_reg[21], g_ro[2].u_ro/c_reg[22]
+ (the first 15 of 24 listed)
+Related violations: <none>
+
+PLHOLDVIO-2#4 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT g_ro[3].u_ro/u_osc/g_inv[12].u_lut is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
+g_ro[3].u_ro/c_reg[0], g_ro[3].u_ro/c_reg[10], g_ro[3].u_ro/c_reg[11],
+g_ro[3].u_ro/c_reg[12], g_ro[3].u_ro/c_reg[13], g_ro[3].u_ro/c_reg[14],
+g_ro[3].u_ro/c_reg[15], g_ro[3].u_ro/c_reg[16], g_ro[3].u_ro/c_reg[17],
+g_ro[3].u_ro/c_reg[18], g_ro[3].u_ro/c_reg[19], g_ro[3].u_ro/c_reg[1],
+g_ro[3].u_ro/c_reg[20], g_ro[3].u_ro/c_reg[21], g_ro[3].u_ro/c_reg[22]
+ (the first 15 of 24 listed)
+Related violations: <none>
+
+PLHOLDVIO-2#5 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT g_ro[4].u_ro/u_osc/g_inv[12].u_lut is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
+g_ro[4].u_ro/c_reg[0], g_ro[4].u_ro/c_reg[10], g_ro[4].u_ro/c_reg[11],
+g_ro[4].u_ro/c_reg[12], g_ro[4].u_ro/c_reg[13], g_ro[4].u_ro/c_reg[14],
+g_ro[4].u_ro/c_reg[15], g_ro[4].u_ro/c_reg[16], g_ro[4].u_ro/c_reg[17],
+g_ro[4].u_ro/c_reg[18], g_ro[4].u_ro/c_reg[19], g_ro[4].u_ro/c_reg[1],
+g_ro[4].u_ro/c_reg[20], g_ro[4].u_ro/c_reg[21], g_ro[4].u_ro/c_reg[22]
+ (the first 15 of 24 listed)
+Related violations: <none>
+
+PLHOLDVIO-2#6 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT g_ro[5].u_ro/u_osc/g_inv[12].u_lut is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
+g_ro[5].u_ro/c_reg[0], g_ro[5].u_ro/c_reg[10], g_ro[5].u_ro/c_reg[11],
+g_ro[5].u_ro/c_reg[12], g_ro[5].u_ro/c_reg[13], g_ro[5].u_ro/c_reg[14],
+g_ro[5].u_ro/c_reg[15], g_ro[5].u_ro/c_reg[16], g_ro[5].u_ro/c_reg[17],
+g_ro[5].u_ro/c_reg[18], g_ro[5].u_ro/c_reg[19], g_ro[5].u_ro/c_reg[1],
+g_ro[5].u_ro/c_reg[20], g_ro[5].u_ro/c_reg[21], g_ro[5].u_ro/c_reg[22]
+ (the first 15 of 24 listed)
+Related violations: <none>
+
+

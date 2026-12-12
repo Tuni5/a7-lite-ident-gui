@@ -1,0 +1,307 @@
+Part xc7a35tfgg484-1
+--- RO0
+g_ro[0].u_ro/u_osc/g_inv[1].u_lut        SLICE_X33Y49     SLICEL.A6LUT
+g_ro[0].u_ro/u_osc/g_inv[2].u_lut        SLICE_X33Y49     SLICEL.B6LUT
+g_ro[0].u_ro/u_osc/g_inv[3].u_lut        SLICE_X33Y49     SLICEL.C6LUT
+g_ro[0].u_ro/u_osc/g_inv[4].u_lut        SLICE_X32Y49     SLICEL.A6LUT
+g_ro[0].u_ro/u_osc/g_inv[5].u_lut        SLICE_X32Y49     SLICEL.B6LUT
+g_ro[0].u_ro/u_osc/g_inv[6].u_lut        SLICE_X32Y49     SLICEL.C6LUT
+g_ro[0].u_ro/u_osc/g_inv[7].u_lut        SLICE_X32Y49     SLICEL.D6LUT
+g_ro[0].u_ro/u_osc/g_inv[8].u_lut        SLICE_X32Y50     SLICEL.C6LUT
+g_ro[0].u_ro/u_osc/g_inv[9].u_lut        SLICE_X32Y50     SLICEL.D6LUT
+g_ro[0].u_ro/u_osc/g_inv[10].u_lut       SLICE_X33Y50     SLICEL.A6LUT
+g_ro[0].u_ro/u_osc/g_inv[11].u_lut       SLICE_X33Y50     SLICEL.B6LUT
+g_ro[0].u_ro/u_osc/g_inv[12].u_lut       SLICE_X32Y50     SLICEL.B6LUT
+g_ro[0].u_ro/u_osc/u_nand                SLICE_X32Y50     SLICEL.A6LUT
+  net g_ro[0].u_ro/u_osc/chain[0]          slow_max 533  fast_min 172
+  net g_ro[0].u_ro/u_osc/chain[1]          slow_max 264  fast_min 82
+  net g_ro[0].u_ro/u_osc/chain[2]          slow_max 148  fast_min 48
+  net g_ro[0].u_ro/u_osc/chain[3]          slow_max 426  fast_min 154
+  net g_ro[0].u_ro/u_osc/chain[4]          slow_max 279  fast_min 97
+  net g_ro[0].u_ro/u_osc/chain[5]          slow_max 158  fast_min 58
+  net g_ro[0].u_ro/u_osc/chain[6]          slow_max 433  fast_min 137
+  net g_ro[0].u_ro/u_osc/chain[7]          slow_max 348  fast_min 119
+  net g_ro[0].u_ro/u_osc/chain[8]          slow_max 433  fast_min 137
+  net g_ro[0].u_ro/u_osc/chain[9]          slow_max 343  fast_min 111
+  net g_ro[0].u_ro/u_osc/chain[10]         slow_max 264  fast_min 82
+  net g_ro[0].u_ro/u_osc/chain[11]         slow_max 347  fast_min 117
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1363  fast_min 561
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1360  fast_min 563
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1360  fast_min 563
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1386  fast_min 593
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1386  fast_min 593
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1386  fast_min 593
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1386  fast_min 593
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1419  fast_min 586
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1419  fast_min 586
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1419  fast_min 586
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1419  fast_min 586
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1363  fast_min 561
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1286  fast_min 544
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1286  fast_min 544
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1286  fast_min 544
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1286  fast_min 544
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1363  fast_min 561
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1363  fast_min 561
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1244  fast_min 533
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1244  fast_min 533
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1244  fast_min 533
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1244  fast_min 533
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1360  fast_min 563
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 1360  fast_min 563
+  net g_ro[0].u_ro/u_osc/chain[12]         slow_max 482  fast_min 184
+--- RO1
+g_ro[1].u_ro/u_osc/g_inv[1].u_lut        SLICE_X31Y73     SLICEL.A6LUT
+g_ro[1].u_ro/u_osc/g_inv[2].u_lut        SLICE_X31Y73     SLICEL.B6LUT
+g_ro[1].u_ro/u_osc/g_inv[3].u_lut        SLICE_X31Y73     SLICEL.C6LUT
+g_ro[1].u_ro/u_osc/g_inv[4].u_lut        SLICE_X31Y73     SLICEL.D6LUT
+g_ro[1].u_ro/u_osc/g_inv[5].u_lut        SLICE_X30Y73     SLICEM.B6LUT
+g_ro[1].u_ro/u_osc/g_inv[6].u_lut        SLICE_X30Y73     SLICEM.C6LUT
+g_ro[1].u_ro/u_osc/g_inv[7].u_lut        SLICE_X30Y73     SLICEM.D6LUT
+g_ro[1].u_ro/u_osc/g_inv[8].u_lut        SLICE_X30Y74     SLICEM.C6LUT
+g_ro[1].u_ro/u_osc/g_inv[9].u_lut        SLICE_X30Y74     SLICEM.D6LUT
+g_ro[1].u_ro/u_osc/g_inv[10].u_lut       SLICE_X31Y74     SLICEL.A6LUT
+g_ro[1].u_ro/u_osc/g_inv[11].u_lut       SLICE_X30Y74     SLICEM.A6LUT
+g_ro[1].u_ro/u_osc/g_inv[12].u_lut       SLICE_X30Y74     SLICEM.B6LUT
+g_ro[1].u_ro/u_osc/u_nand                SLICE_X30Y73     SLICEM.A6LUT
+  net g_ro[1].u_ro/u_osc/chain[0]          slow_max 295  fast_min 105
+  net g_ro[1].u_ro/u_osc/chain[1]          slow_max 264  fast_min 82
+  net g_ro[1].u_ro/u_osc/chain[2]          slow_max 148  fast_min 48
+  net g_ro[1].u_ro/u_osc/chain[3]          slow_max 433  fast_min 137
+  net g_ro[1].u_ro/u_osc/chain[4]          slow_max 351  fast_min 114
+  net g_ro[1].u_ro/u_osc/chain[5]          slow_max 160  fast_min 53
+  net g_ro[1].u_ro/u_osc/chain[6]          slow_max 465  fast_min 121
+  net g_ro[1].u_ro/u_osc/chain[7]          slow_max 302  fast_min 108
+  net g_ro[1].u_ro/u_osc/chain[8]          slow_max 465  fast_min 121
+  net g_ro[1].u_ro/u_osc/chain[9]          slow_max 343  fast_min 111
+  net g_ro[1].u_ro/u_osc/chain[10]         slow_max 494  fast_min 169
+  net g_ro[1].u_ro/u_osc/chain[11]         slow_max 286  fast_min 91
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1007  fast_min 384
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1619  fast_min 646
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1619  fast_min 646
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1770  fast_min 711
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1770  fast_min 711
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1770  fast_min 711
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1770  fast_min 711
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 946  fast_min 348
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 946  fast_min 348
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 946  fast_min 348
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 946  fast_min 348
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1007  fast_min 384
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1912  fast_min 771
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1912  fast_min 771
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1912  fast_min 771
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1912  fast_min 771
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1007  fast_min 384
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1007  fast_min 384
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1467  fast_min 580
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1467  fast_min 580
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1467  fast_min 580
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1467  fast_min 580
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1619  fast_min 646
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 1619  fast_min 646
+  net g_ro[1].u_ro/u_osc/chain[12]         slow_max 507  fast_min 182
+--- RO2
+g_ro[2].u_ro/u_osc/g_inv[1].u_lut        SLICE_X32Y98     SLICEL.C6LUT
+g_ro[2].u_ro/u_osc/g_inv[2].u_lut        SLICE_X32Y98     SLICEL.D6LUT
+g_ro[2].u_ro/u_osc/g_inv[3].u_lut        SLICE_X33Y100    SLICEL.B6LUT
+g_ro[2].u_ro/u_osc/g_inv[4].u_lut        SLICE_X33Y100    SLICEL.C6LUT
+g_ro[2].u_ro/u_osc/g_inv[5].u_lut        SLICE_X33Y100    SLICEL.D6LUT
+g_ro[2].u_ro/u_osc/g_inv[6].u_lut        SLICE_X32Y100    SLICEL.A6LUT
+g_ro[2].u_ro/u_osc/g_inv[7].u_lut        SLICE_X32Y100    SLICEL.B6LUT
+g_ro[2].u_ro/u_osc/g_inv[8].u_lut        SLICE_X32Y100    SLICEL.C6LUT
+g_ro[2].u_ro/u_osc/g_inv[9].u_lut        SLICE_X32Y100    SLICEL.D6LUT
+g_ro[2].u_ro/u_osc/g_inv[10].u_lut       SLICE_X33Y100    SLICEL.A6LUT
+g_ro[2].u_ro/u_osc/g_inv[11].u_lut       SLICE_X33Y98     SLICEL.A6LUT
+g_ro[2].u_ro/u_osc/g_inv[12].u_lut       SLICE_X32Y98     SLICEL.B6LUT
+g_ro[2].u_ro/u_osc/u_nand                SLICE_X32Y98     SLICEL.A6LUT
+  net g_ro[2].u_ro/u_osc/chain[0]          slow_max 487  fast_min 171
+  net g_ro[2].u_ro/u_osc/chain[1]          slow_max 433  fast_min 137
+  net g_ro[2].u_ro/u_osc/chain[2]          slow_max 482  fast_min 171
+  net g_ro[2].u_ro/u_osc/chain[3]          slow_max 148  fast_min 48
+  net g_ro[2].u_ro/u_osc/chain[4]          slow_max 433  fast_min 137
+  net g_ro[2].u_ro/u_osc/chain[5]          slow_max 350  fast_min 118
+  net g_ro[2].u_ro/u_osc/chain[6]          slow_max 279  fast_min 97
+  net g_ro[2].u_ro/u_osc/chain[7]          slow_max 158  fast_min 58
+  net g_ro[2].u_ro/u_osc/chain[8]          slow_max 433  fast_min 137
+  net g_ro[2].u_ro/u_osc/chain[9]          slow_max 343  fast_min 111
+  net g_ro[2].u_ro/u_osc/chain[10]         slow_max 405  fast_min 142
+  net g_ro[2].u_ro/u_osc/chain[11]         slow_max 497  fast_min 157
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1589  fast_min 647
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1700  fast_min 703
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1700  fast_min 703
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1837  fast_min 731
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1837  fast_min 731
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1837  fast_min 731
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1837  fast_min 731
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1546  fast_min 633
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1546  fast_min 633
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1546  fast_min 633
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1546  fast_min 633
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1589  fast_min 647
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1406  fast_min 580
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1406  fast_min 580
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1406  fast_min 580
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1406  fast_min 580
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1589  fast_min 647
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1589  fast_min 647
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1841  fast_min 757
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1841  fast_min 757
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1841  fast_min 757
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1841  fast_min 757
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1700  fast_min 703
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 1700  fast_min 703
+  net g_ro[2].u_ro/u_osc/chain[12]         slow_max 455  fast_min 157
+--- RO3
+g_ro[3].u_ro/u_osc/g_inv[1].u_lut        SLICE_X38Y51     SLICEM.C6LUT
+g_ro[3].u_ro/u_osc/g_inv[2].u_lut        SLICE_X38Y51     SLICEM.D6LUT
+g_ro[3].u_ro/u_osc/g_inv[3].u_lut        SLICE_X39Y49     SLICEL.B6LUT
+g_ro[3].u_ro/u_osc/g_inv[4].u_lut        SLICE_X39Y49     SLICEL.C6LUT
+g_ro[3].u_ro/u_osc/g_inv[5].u_lut        SLICE_X39Y49     SLICEL.D6LUT
+g_ro[3].u_ro/u_osc/g_inv[6].u_lut        SLICE_X38Y49     SLICEM.A6LUT
+g_ro[3].u_ro/u_osc/g_inv[7].u_lut        SLICE_X38Y49     SLICEM.B6LUT
+g_ro[3].u_ro/u_osc/g_inv[8].u_lut        SLICE_X38Y49     SLICEM.C6LUT
+g_ro[3].u_ro/u_osc/g_inv[9].u_lut        SLICE_X38Y49     SLICEM.D6LUT
+g_ro[3].u_ro/u_osc/g_inv[10].u_lut       SLICE_X39Y49     SLICEL.A6LUT
+g_ro[3].u_ro/u_osc/g_inv[11].u_lut       SLICE_X39Y51     SLICEL.A6LUT
+g_ro[3].u_ro/u_osc/g_inv[12].u_lut       SLICE_X38Y51     SLICEM.B6LUT
+g_ro[3].u_ro/u_osc/u_nand                SLICE_X38Y51     SLICEM.A6LUT
+  net g_ro[3].u_ro/u_osc/chain[0]          slow_max 670  fast_min 225
+  net g_ro[3].u_ro/u_osc/chain[1]          slow_max 465  fast_min 121
+  net g_ro[3].u_ro/u_osc/chain[2]          slow_max 716  fast_min 252
+  net g_ro[3].u_ro/u_osc/chain[3]          slow_max 148  fast_min 48
+  net g_ro[3].u_ro/u_osc/chain[4]          slow_max 433  fast_min 137
+  net g_ro[3].u_ro/u_osc/chain[5]          slow_max 354  fast_min 116
+  net g_ro[3].u_ro/u_osc/chain[6]          slow_max 286  fast_min 91
+  net g_ro[3].u_ro/u_osc/chain[7]          slow_max 160  fast_min 53
+  net g_ro[3].u_ro/u_osc/chain[8]          slow_max 465  fast_min 121
+  net g_ro[3].u_ro/u_osc/chain[9]          slow_max 873  fast_min 299
+  net g_ro[3].u_ro/u_osc/chain[10]         slow_max 403  fast_min 142
+  net g_ro[3].u_ro/u_osc/chain[11]         slow_max 518  fast_min 162
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1300  fast_min 531
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1234  fast_min 516
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1234  fast_min 516
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1376  fast_min 572
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1376  fast_min 572
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1376  fast_min 572
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1376  fast_min 572
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1352  fast_min 552
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1352  fast_min 552
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1352  fast_min 552
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1352  fast_min 552
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1300  fast_min 531
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1425  fast_min 582
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1425  fast_min 582
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1425  fast_min 582
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1425  fast_min 582
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1300  fast_min 531
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1300  fast_min 531
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1239  fast_min 506
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1239  fast_min 506
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1239  fast_min 506
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1239  fast_min 506
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1234  fast_min 516
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 1234  fast_min 516
+  net g_ro[3].u_ro/u_osc/chain[12]         slow_max 478  fast_min 166
+--- RO4
+g_ro[4].u_ro/u_osc/g_inv[1].u_lut        SLICE_X40Y75     SLICEL.B6LUT
+g_ro[4].u_ro/u_osc/g_inv[2].u_lut        SLICE_X40Y75     SLICEL.C6LUT
+g_ro[4].u_ro/u_osc/g_inv[3].u_lut        SLICE_X40Y75     SLICEL.D6LUT
+g_ro[4].u_ro/u_osc/g_inv[4].u_lut        SLICE_X40Y75     SLICEL.C5LUT
+g_ro[4].u_ro/u_osc/g_inv[5].u_lut        SLICE_X40Y77     SLICEL.D6LUT
+g_ro[4].u_ro/u_osc/g_inv[6].u_lut        SLICE_X40Y77     SLICEL.A5LUT
+g_ro[4].u_ro/u_osc/g_inv[7].u_lut        SLICE_X40Y77     SLICEL.B5LUT
+g_ro[4].u_ro/u_osc/g_inv[8].u_lut        SLICE_X40Y77     SLICEL.C5LUT
+g_ro[4].u_ro/u_osc/g_inv[9].u_lut        SLICE_X40Y77     SLICEL.D5LUT
+g_ro[4].u_ro/u_osc/g_inv[10].u_lut       SLICE_X40Y77     SLICEL.A6LUT
+g_ro[4].u_ro/u_osc/g_inv[11].u_lut       SLICE_X40Y77     SLICEL.B6LUT
+g_ro[4].u_ro/u_osc/g_inv[12].u_lut       SLICE_X40Y77     SLICEL.C6LUT
+g_ro[4].u_ro/u_osc/u_nand                SLICE_X40Y74     SLICEL.D6LUT
+  net g_ro[4].u_ro/u_osc/chain[0]          slow_max 601  fast_min 218
+  net g_ro[4].u_ro/u_osc/chain[1]          slow_max 852  fast_min 287
+  net g_ro[4].u_ro/u_osc/chain[2]          slow_max 433  fast_min 137
+  net g_ro[4].u_ro/u_osc/chain[3]          slow_max 279  fast_min 98
+  net g_ro[4].u_ro/u_osc/chain[4]          slow_max 1019  fast_min 351
+  net g_ro[4].u_ro/u_osc/chain[5]          slow_max 607  fast_min 213
+  net g_ro[4].u_ro/u_osc/chain[6]          slow_max 1267  fast_min 413
+  net g_ro[4].u_ro/u_osc/chain[7]          slow_max 1202  fast_min 425
+  net g_ro[4].u_ro/u_osc/chain[8]          slow_max 842  fast_min 280
+  net g_ro[4].u_ro/u_osc/chain[9]          slow_max 657  fast_min 218
+  net g_ro[4].u_ro/u_osc/chain[10]         slow_max 279  fast_min 97
+  net g_ro[4].u_ro/u_osc/chain[11]         slow_max 419  fast_min 152
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1000  fast_min 408
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1067  fast_min 423
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1067  fast_min 423
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 916  fast_min 359
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 916  fast_min 359
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 916  fast_min 359
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 916  fast_min 359
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1474  fast_min 634
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1474  fast_min 634
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1474  fast_min 634
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1474  fast_min 634
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1000  fast_min 408
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1325  fast_min 571
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1325  fast_min 571
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1325  fast_min 571
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1325  fast_min 571
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1000  fast_min 408
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1000  fast_min 408
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1208  fast_min 477
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1208  fast_min 477
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1208  fast_min 477
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1208  fast_min 477
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1067  fast_min 423
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 1067  fast_min 423
+  net g_ro[4].u_ro/u_osc/chain[12]         slow_max 766  fast_min 301
+--- RO5
+g_ro[5].u_ro/u_osc/g_inv[1].u_lut        SLICE_X36Y98     SLICEL.C6LUT
+g_ro[5].u_ro/u_osc/g_inv[2].u_lut        SLICE_X36Y98     SLICEL.D6LUT
+g_ro[5].u_ro/u_osc/g_inv[3].u_lut        SLICE_X37Y100    SLICEL.B6LUT
+g_ro[5].u_ro/u_osc/g_inv[4].u_lut        SLICE_X37Y100    SLICEL.C6LUT
+g_ro[5].u_ro/u_osc/g_inv[5].u_lut        SLICE_X37Y100    SLICEL.D6LUT
+g_ro[5].u_ro/u_osc/g_inv[6].u_lut        SLICE_X36Y100    SLICEL.A6LUT
+g_ro[5].u_ro/u_osc/g_inv[7].u_lut        SLICE_X36Y100    SLICEL.B6LUT
+g_ro[5].u_ro/u_osc/g_inv[8].u_lut        SLICE_X36Y100    SLICEL.C6LUT
+g_ro[5].u_ro/u_osc/g_inv[9].u_lut        SLICE_X36Y100    SLICEL.D6LUT
+g_ro[5].u_ro/u_osc/g_inv[10].u_lut       SLICE_X37Y100    SLICEL.A6LUT
+g_ro[5].u_ro/u_osc/g_inv[11].u_lut       SLICE_X37Y98     SLICEL.A6LUT
+g_ro[5].u_ro/u_osc/g_inv[12].u_lut       SLICE_X36Y98     SLICEL.B6LUT
+g_ro[5].u_ro/u_osc/u_nand                SLICE_X36Y98     SLICEL.A6LUT
+  net g_ro[5].u_ro/u_osc/chain[0]          slow_max 487  fast_min 171
+  net g_ro[5].u_ro/u_osc/chain[1]          slow_max 433  fast_min 137
+  net g_ro[5].u_ro/u_osc/chain[2]          slow_max 451  fast_min 140
+  net g_ro[5].u_ro/u_osc/chain[3]          slow_max 148  fast_min 48
+  net g_ro[5].u_ro/u_osc/chain[4]          slow_max 433  fast_min 137
+  net g_ro[5].u_ro/u_osc/chain[5]          slow_max 350  fast_min 118
+  net g_ro[5].u_ro/u_osc/chain[6]          slow_max 279  fast_min 97
+  net g_ro[5].u_ro/u_osc/chain[7]          slow_max 158  fast_min 58
+  net g_ro[5].u_ro/u_osc/chain[8]          slow_max 433  fast_min 137
+  net g_ro[5].u_ro/u_osc/chain[9]          slow_max 343  fast_min 111
+  net g_ro[5].u_ro/u_osc/chain[10]         slow_max 405  fast_min 142
+  net g_ro[5].u_ro/u_osc/chain[11]         slow_max 497  fast_min 157
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1902  fast_min 791
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1709  fast_min 682
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1709  fast_min 682
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1568  fast_min 628
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1568  fast_min 628
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1568  fast_min 628
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1568  fast_min 628
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 2011  fast_min 797
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 2011  fast_min 797
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 2011  fast_min 797
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 2011  fast_min 797
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1902  fast_min 791
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1404  fast_min 548
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1404  fast_min 548
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1404  fast_min 548
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1404  fast_min 548
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1902  fast_min 791
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1902  fast_min 791
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1733  fast_min 709
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1733  fast_min 709
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1733  fast_min 709
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1733  fast_min 709
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1709  fast_min 682
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 1709  fast_min 682
+  net g_ro[5].u_ro/u_osc/chain[12]         slow_max 455  fast_min 157

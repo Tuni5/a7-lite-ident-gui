@@ -4,6 +4,8 @@ A quick identity and speed check for the MicroPhase A7-Lite (XC7A35T-FGG484). Pl
 
 Why it exists: on my board the FPGA's date code, lot number and 2D code are lasered off, so the package doesn't tell me the speed grade.
 
+**Built and measured by [Tony Frank](https://tonyfrank.com).** I design, bring up and measure FPGA and memory boards. Got one that doesn't behave? hello@tonyfrank.com
+
 ## Run it
 
 | Step | File | What it does |

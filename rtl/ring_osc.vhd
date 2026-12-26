@@ -1,5 +1,5 @@
--- Ringoszillator: 1 NAND (Freigabe) + INV_STAGES Inverter, alles LUTs.
--- INV_STAGES muss gerade sein. Stufen gesamt = INV_STAGES + 1.
+-- Ring oscillator: 1 NAND (enable) + INV_STAGES inverters, all LUTs.
+-- INV_STAGES must be even. Total stages = INV_STAGES + 1.
 library ieee;
 use ieee.std_logic_1164.all;
 library unisim;

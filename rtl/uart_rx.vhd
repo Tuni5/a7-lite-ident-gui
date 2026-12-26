@@ -1,4 +1,4 @@
--- UART-Empfaenger 8N1, Abtastung in Bitmitte
+-- UART receiver 8N1, samples at mid-bit
 library ieee;
 use ieee.std_logic_1164.all;
 
@@ -32,9 +32,9 @@ begin
         end if;
       elsif cnt = CLKS_PER_BIT-1 then
         cnt <= 0;
-        if bits = 0 then              -- Mitte Startbit
+        if bits = 0 then              -- middle of the start bit
           if s1 = '0' then bits <= 1; else run <= '0'; end if;
-        elsif bits = 9 then           -- Stoppbit
+        elsif bits = 9 then           -- stop bit
           run <= '0';
           if s1 = '1' then valid <= '1'; end if;
         else

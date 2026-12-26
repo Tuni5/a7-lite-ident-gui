@@ -1,6 +1,6 @@
--- Ringoszillator mit Zaehler in der Oszillator-Domaene.
--- Ablauf von aussen: clr = 1, clr = 0, en fuer das Messfenster = 1, en = 0,
--- kurz warten, count lesen (steht dann still).
+-- Ring oscillator with a counter in the oscillator domain.
+-- Sequence from outside: clr = 1, clr = 0, en = 1 for the measuring window, en = 0,
+-- wait briefly, read count (it stands still then).
 library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;

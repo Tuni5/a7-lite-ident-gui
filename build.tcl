@@ -1,23 +1,23 @@
-# Build ohne Projekt:  vivado -mode batch -source build.tcl [-tclargs <speedgrade>]
-# Standard ist Speedgrade -1 (der Grad des Bausteins ist nicht belegbar).
+# Build without a project:  vivado -mode batch -source build.tcl [-tclargs <speedgrade>]
+# Default is speed grade -1 (the part's real grade can't be verified).
 set sg 1
 if {[llength $argv] > 0} { set sg [lindex $argv 0] }
 set part "xc7a35tfgg484-$sg"
 set top  a7lite_ident
 file mkdir out
-puts "== Build fuer $part =="
+puts "== Build for $part =="
 
 read_vhdl [glob rtl/*.vhd]
 read_xdc  constr/a7lite.xdc
 synth_design -top $top -part $part -flatten_hierarchy none
 
-# Ringoszillatoren: Schleifen sind gewollt
+# Ring oscillators: the loops are intended
 catch { set_property ALLOW_COMBINATORIAL_LOOPS TRUE [get_nets -hier -filter {NAME =~ *u_osc/chain*}] }
 catch { set_property SEVERITY {Warning} [get_drc_checks LUTLP-1] }
 
-# Je Oszillator (mit Zaehler) eine Clock-Region
+# One clock region per oscillator (with its counter)
 set crs [lsort [get_property NAME [get_clock_regions]]]
-puts "Clock-Regionen: $crs"
+puts "Clock regions: $crs"
 for {set i 0} {$i < 6} {incr i} {
   set cr [lindex $crs [expr {$i % [llength $crs]}]]
   create_pblock pb_ro$i
@@ -35,7 +35,7 @@ report_io             -file out/io.rpt
 report_drc            -file out/drc.rpt
 write_checkpoint -force out/$top.dcp
 
-# Lage und Modell-Laufzeiten der Ringoszillatoren (Laufzeiten: ungetestete Abfrage)
+# Placement and model delays of the ring oscillators (delays: untested query)
 set f [open out/ro_place.rpt w]
 puts $f "Part $part"
 for {set i 0} {$i < 6} {incr i} {
@@ -54,7 +54,7 @@ for {set i 0} {$i < 6} {incr i} {
 }
 close $f
 
-# Modell je Oszillator: Summe der Leitungslaufzeiten im Ring (ps) fuer die GUI
+# Model per oscillator: sum of the net delays in the ring (ps), for the GUI
 set g [open out/ro_model.csv w]
 puts $g "ro,net_slow_max_ps,net_fast_min_ps"
 for {set i 0} {$i < 6} {incr i} {
@@ -77,4 +77,4 @@ for {set i 0} {$i < 6} {incr i} {
 close $g
 
 write_bitstream -force out/$top.bit
-puts "== fertig: out/$top.bit =="
+puts "== done: out/$top.bit =="

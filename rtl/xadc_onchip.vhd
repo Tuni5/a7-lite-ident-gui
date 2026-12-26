@@ -1,5 +1,5 @@
--- XADC im Default-Modus (nur interne Sensoren), Auslesen ueber DRP.
--- Werte 12 Bit: Temperatur, VCCINT, VCCAUX, VCCBRAM.
+-- XADC in default mode (internal sensors only), read over DRP.
+-- 12-bit values: temperature, VCCINT, VCCAUX, VCCBRAM.
 library ieee;
 use ieee.std_logic_1164.all;
 library unisim;
@@ -27,8 +27,8 @@ begin
   u_xadc : XADC
     generic map (
       INIT_40 => X"0000",
-      INIT_41 => X"0F0F",    -- Default-Sequenz, Alarme aus
-      INIT_42 => X"0400")    -- ADCCLK = DCLK / 4 = 12,5 MHz
+      INIT_41 => X"0F0F",    -- default sequence, alarms off
+      INIT_42 => X"0400")    -- ADCCLK = DCLK / 4 = 12.5 MHz
     port map (
       DADDR => daddr, DCLK => clk, DEN => den, DI => X"0000", DWE => '0',
       DO => do, DRDY => drdy, RESET => '0',
@@ -51,7 +51,7 @@ begin
           when 2 => daddr <= "0000010";
           when others => daddr <= "0000110";
         end case;
-        if tmo = 65535 then       -- etwa 760 Lesungen je Sekunde
+        if tmo = 65535 then       -- about 760 readings per second
           den <= '1'; busy <= '1'; tmo <= 0;
         else
           tmo <= tmo + 1;
@@ -65,7 +65,7 @@ begin
         end case;
         busy <= '0';
         if sel = 3 then sel <= 0; else sel <= sel + 1; end if;
-      elsif tmo = 65535 then      -- DRP antwortet nicht: neu versuchen
+      elsif tmo = 65535 then      -- DRP does not answer: try again
         busy <= '0'; tmo <= 0;
       else
         tmo <= tmo + 1;

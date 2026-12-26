@@ -1,5 +1,5 @@
 #!/bin/sh
-# GHDL-Simulation mit Ersatzbibliothek fuer unisim
+# GHDL simulation with a stand-in library for unisim
 set -e
 cd "$(dirname "$0")"
 rm -rf work && mkdir work

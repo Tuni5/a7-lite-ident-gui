@@ -1,5 +1,5 @@
--- Liest die 57-Bit-Device-DNA (DNA_PORT) und FUSE_USER (EFUSE_USR).
--- dna(56) ist das zuerst ausgegebene Bit.
+-- Reads the 57-bit device DNA (DNA_PORT) and FUSE_USER (EFUSE_USR).
+-- dna(56) is the first bit shifted out.
 library ieee;
 use ieee.std_logic_1164.all;
 library unisim;
@@ -38,9 +38,9 @@ begin
       case st is
         when S_WAIT =>
           if wcnt = 255 then st <= S_READ; rd <= '1'; else wcnt <= wcnt + 1; end if;
-        when S_READ =>            -- READ liegt jetzt an, wird mit der naechsten Flanke uebernommen
+        when S_READ =>            -- READ is asserted now, taken over on the next edge
           st <= S_SHIFT; n <= 0;
-        when S_SHIFT =>           -- abwechselnd: Bit uebernehmen, dann schieben
+        when S_SHIFT =>           -- alternating: take the bit, then shift
           if shf = '0' and n < 57 then
             reg <= reg(55 downto 0) & dout;
             n   <= n + 1;

@@ -1,5 +1,5 @@
 @echo off
-rem Sucht vivado.bat. Wer es fest eintragen will: set VIVADO_BAT=C:\...\Vivado\bin\vivado.bat
+rem Looks for vivado.bat. To set it by hand: set VIVADO_BAT=C:\...\Vivado\bin\vivado.bat
 if defined VIVADO_BAT if exist "%VIVADO_BAT%" exit /b 0
 for /f "delims=" %%i in ('where vivado.bat 2^>nul') do (set "VIVADO_BAT=%%i" & exit /b 0)
 for %%r in (C:\AMDDesignTools C:\Xilinx C:\AMD D:\AMDDesignTools D:\Xilinx D:\AMD) do (
@@ -9,5 +9,5 @@ for %%r in (C:\AMDDesignTools C:\Xilinx C:\AMD D:\AMDDesignTools D:\Xilinx D:\AM
     for /d %%w in ("%%v\*") do if exist "%%w\bin\vivado.bat" (set "VIVADO_BAT=%%w\bin\vivado.bat" & exit /b 0)
   )
 )
-echo Vivado nicht gefunden. Pfad aus dem Arty-Projekt uebernehmen: set VIVADO_BAT=...
+echo Vivado not found. Set the path yourself: set VIVADO_BAT=...
 exit /b 1

@@ -1,7 +1,7 @@
--- tf-a7-lite-ident: Identitaets- und Geschwindigkeits-Check fuer das MicroPhase A7-Lite
--- Reines VHDL, keine CPU. Der PC fragt mit '?' (115200 8N1), das FPGA antwortet mit einer Zeile:
+-- tf-a7-lite-ident: identity and speed check for the MicroPhase A7-Lite
+-- Plain VHDL, no CPU. The PC asks with '?' (115200 8N1), the FPGA answers with one line:
 --   $ID1 <dna:15> <fuse_user:8> <temp:3> <vccint:3> <vccaux:3> <vccbram:3> <ro0:6> .. <ro5:6> <keys:1>
--- Alle Werte hexadezimal. keys: Bit0 = KEY1, Bit1 = KEY2 (1 = gedrueckt).
+-- All values in hex. keys: bit 0 = KEY1, bit 1 = KEY2 (1 = pressed).
 library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
@@ -9,7 +9,7 @@ use ieee.numeric_std.all;
 entity a7lite_ident is
   generic (
     CLKS_PER_BIT : positive := 434;   -- 50 MHz / 115200
-    GATE_BITS    : positive := 20;    -- Messfenster 2**20 Takte = 20,97 ms
+    GATE_BITS    : positive := 20;    -- measuring window 2**20 clocks = 20.97 ms
     INV_STAGES   : positive := 12);
   port (
     clk50   : in  std_logic;
@@ -47,7 +47,7 @@ architecture rtl of a7lite_ident is
     else return std_logic_vector(to_unsigned(55 + v, 8)); end if;
   end function;
 
-  -- Messwerte
+  -- Readings
   signal dna       : std_logic_vector(56 downto 0);
   signal fuse      : std_logic_vector(31 downto 0);
   signal temp, vint, vaux, vbram : std_logic_vector(11 downto 0) := (others => '0');
@@ -57,7 +57,7 @@ architecture rtl of a7lite_ident is
   signal ro_en     : std_logic_vector(N_RO-1 downto 0) := (others => '0');
   signal ro_clr    : std_logic := '0';
 
-  -- Ablauf Ringoszillatoren
+  -- Ring oscillator sequence
   type mst_t is (M_CLR, M_RUN, M_SETTLE, M_LATCH);
   signal mst   : mst_t := M_CLR;
   signal msel  : integer range 0 to N_RO-1 := 0;
@@ -67,7 +67,7 @@ architecture rtl of a7lite_ident is
   signal rx_data, tx_data : std_logic_vector(7 downto 0);
   signal rx_valid, tx_start, tx_busy : std_logic;
   signal snap   : std_logic_vector(4*N_NIB-1 downto 0) := (others => '0');
-  signal sidx   : integer range 0 to TEMPLATE'length := 0;   -- 0 = Ruhe
+  signal sidx   : integer range 0 to TEMPLATE'length := 0;   -- 0 = idle
   signal key_s0, key_s1 : std_logic_vector(1 downto 0) := "11";
 
   -- LEDs
@@ -96,7 +96,7 @@ begin
     port map (clk => clk50, data => tx_data, start => tx_start, busy => tx_busy, txd => uart_tx);
 
   ---------------------------------------------------------------------------
-  -- Ringoszillatoren nacheinander messen (immer nur einer laeuft)
+  -- Measure the ring oscillators one after another (only one runs at a time)
   process (clk50)
   begin
     if rising_edge(clk50) then
@@ -126,7 +126,7 @@ begin
   end process;
 
   ---------------------------------------------------------------------------
-  -- Antwort auf '?'
+  -- Answer to '?'
   process (clk50)
     variable c : character;
     variable o : integer range 0 to N_NIB-1;
@@ -159,7 +159,7 @@ begin
   end process;
 
   ---------------------------------------------------------------------------
-  -- LED1: Herzschlag etwa 0,75 Hz. LED2: leuchtet, solange der PC abfragt.
+  -- LED1: heartbeat, about 0.75 Hz. LED2: on while the PC is polling.
   process (clk50)
   begin
     if rising_edge(clk50) then

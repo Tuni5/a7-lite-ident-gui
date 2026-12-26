@@ -1,9 +1,9 @@
-"""Verbindung zum Ident-Bitstream: Abfrage '?', Antwort '$ID1 ...'. Port 'SIM' = eingebautes Modell."""
+"""Link to the ident bitstream: query '?', answer '$ID1 ...'. Port 'SIM' = built-in model."""
 import random
 import time
 
-GATE_S = (1 << 20) / 50e6      # Messfenster 20,97 ms
-STAGES = 13                    # 1 NAND + 12 Inverter
+GATE_S = (1 << 20) / 50e6      # measuring window 20.97 ms
+STAGES = 13                    # 1 NAND + 12 inverters
 N_RO = 6
 
 
@@ -12,17 +12,17 @@ class LinkError(Exception):
 
 
 def parse(line):
-    """Zerlegt eine Statuszeile. Wirft LinkError bei falschem Format."""
+    """Parses a status line. Raises LinkError if the format is wrong."""
     t = line.strip().split()
     if len(t) != 14 or t[0] != "$ID1":
-        raise LinkError("unerwartete Zeile: %r" % line.strip())
+        raise LinkError("unexpected line: %r" % line.strip())
     want = [15, 8, 3, 3, 3, 3] + [6] * N_RO + [1]
     if [len(x) for x in t[1:]] != want:
-        raise LinkError("falsche Feldlaengen: %r" % line.strip())
+        raise LinkError("wrong field lengths: %r" % line.strip())
     try:
         v = [int(x, 16) for x in t[1:]]
     except ValueError:
-        raise LinkError("kein Hex: %r" % line.strip())
+        raise LinkError("not hex: %r" % line.strip())
     dna = v[0]
     ro = []
     for c in v[6:6 + N_RO]:
@@ -46,7 +46,7 @@ def parse(line):
 
 
 class SimBoard:
-    """Board-Modell fuer 3_gui.bat SIM."""
+    """Board model for 3_gui.bat SIM."""
     def query(self):
         cnt = [int((95e6 + i * 0.8e6 + random.gauss(0, 2e4)) * GATE_S) for i in range(N_RO)]
         return "$ID1 0A5C3F0123456B7 00000000 9C6 555 99A 555 " + \
@@ -72,7 +72,7 @@ class SerialBoard:
         except Exception as e:
             raise LinkError(str(e))
         if not line.endswith("\n"):
-            raise LinkError("keine Antwort (Timeout)")
+            raise LinkError("no answer (timeout)")
         return line
 
     def close(self):
@@ -83,7 +83,7 @@ class SerialBoard:
 
 
 def find_port():
-    """Sucht den CH340 (VID 1A86). Gibt None zurueck, wenn keiner da ist."""
+    """Looks for the CH340 (VID 1A86). Returns None if there is none."""
     try:
         from serial.tools import list_ports
     except ImportError:

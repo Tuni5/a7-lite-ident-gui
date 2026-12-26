@@ -34,18 +34,18 @@ begin
     variable s  : string(1 to 120);
     variable n  : integer;
   begin
-    wait for 7 ms;                 -- XADC braucht 4 x 1,3 ms; Oszillatoren je etwa 21 us
+    wait for 7 ms;                 -- XADC needs 4 x 1.3 ms; oscillators about 21 us each
     for pass in 1 to 2 loop
       if pass = 2 then key_n <= "10"; wait for 1 us; end if;
-      send(rx, 'x');               -- unbekanntes Zeichen: keine Antwort erwartet
+      send(rx, 'x');               -- unknown character: no answer expected
       send(rx, '?');
       n := 0;
       loop
         wait until tx = '0' for 5 ms;
-        assert tx = '0' report "keine Antwort" severity failure;
+        assert tx = '0' report "no answer" severity failure;
         wait for TBIT * 3 / 2;
         for i in 0 to 7 loop v(i) := tx; wait for TBIT; end loop;
-        assert tx = '1' report "Stoppbit fehlt" severity failure;
+        assert tx = '1' report "stop bit missing" severity failure;
         exit when v = X"0A";
         if v /= X"0D" then n := n + 1; s(n) := character'val(to_integer(unsigned(v))); end if;
       end loop;

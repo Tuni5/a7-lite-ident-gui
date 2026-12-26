@@ -1,4 +1,4 @@
--- Ersatz fuer die Xilinx-Bibliothek "unisim", nur fuer die GHDL-Simulation.
+-- Stand-in for the Xilinx library "unisim", only for the GHDL simulation.
 library ieee;
 use ieee.std_logic_1164.all;
 package vcomponents is
@@ -39,7 +39,7 @@ entity DNA_PORT is
   port (DOUT : out std_ulogic; CLK, DIN, READ, SHIFT : in std_ulogic);
 end entity;
 architecture sim of DNA_PORT is
-  -- Testwert 0x12345678 9ABCDE5 (57 Bit): oberstes Bit zuerst
+  -- Test value 0x12345678 9ABCDE5 (57 bit): top bit first
   constant V : std_logic_vector(56 downto 0) := "0" & X"A5C3F0123456B7";
   signal r : std_logic_vector(56 downto 0) := (others => '0');
 begin
@@ -67,7 +67,7 @@ entity LUT1 is
   port (O : out std_ulogic; I0 : in std_ulogic);
 end entity;
 architecture sim of LUT1 is begin
-  O <= '0' after 400 ps when I0 = '1' else '1' after 400 ps;   -- INIT "01": Inverter
+  O <= '0' after 400 ps when I0 = '1' else '1' after 400 ps;   -- INIT "01": inverter
 end architecture;
 
 library ieee; use ieee.std_logic_1164.all;
@@ -103,9 +103,9 @@ begin
       if DEN = '1' then a <= DADDR; end if;
       if d2 = '1' then
         case a is
-          when "0000000" => DO <= X"9C60";   -- 0x9C6 = 34,7 C
-          when "0000001" => DO <= X"5550";   -- 1,000 V
-          when "0000010" => DO <= X"99A0";   -- 1,800 V
+          when "0000000" => DO <= X"9C60";   -- 0x9C6 = 34.7 C
+          when "0000001" => DO <= X"5550";   -- 1.000 V
+          when "0000010" => DO <= X"99A0";   -- 1.800 V
           when "0000110" => DO <= X"5540";
           when others    => DO <= X"FFFF";
         end case;

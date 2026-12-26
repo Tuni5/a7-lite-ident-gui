@@ -1,4 +1,4 @@
--- UART-Sender 8N1
+-- UART transmitter 8N1
 library ieee;
 use ieee.std_logic_1164.all;
 
